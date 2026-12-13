@@ -60,8 +60,7 @@ Security+ ██████░░░░░░░░░░░░░░  in progr
 
 ## `> projects`
 
-My first major project is on the way. Repos will be pinned here as they go public.
-
+**[BRUCE lab](https://github.com/rohith10r/BRUCE-lab)** (v1.0): a unified CTF workspace with a connected terminal, forensics lab, recon pipelines and flag hunter. v2.0 coming soon.
 ---
 
 ## `> connect`
